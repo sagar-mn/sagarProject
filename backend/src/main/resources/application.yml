@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: ecommerce-backend
+  
+  datasource:
+    url: jdbc:h2:mem:ecommerce_db
+    username: sa
+    password: password
+    driver-class-name: org.h2.Driver
+
+  h2:
+    console:
+      enabled: true
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.H2Dialect
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+jwt:
+  secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+  expiration: 86400000 # 1 day
+
+api:
+  stripe:
+    secret-key: sk_test_placeholder_for_stripe
+  cloudinary:
+    api-key: cloudinary_placeholder_key
+    api-secret: cloudinary_placeholder_secret
+
+server:
+  port: 8080

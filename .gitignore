@@ -1,0 +1,15 @@
+# Backend
+backend/target/
+backend/.mvn/
+backend/jdk17/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.DS_Store
+
+# General
+.idea/
+*.iml
+.vscode/
+backend/jdk17.zip
